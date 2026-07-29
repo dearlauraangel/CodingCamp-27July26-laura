@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Theme Variables */
+body {
+    background-color: #f4f6f9;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Dark Mode Theme */
+body.dark-mode {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+
+.dashboard-container {
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Header & Greeting */
+.greeting-card {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    color: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(108, 92, 231, 0.2);
+}
+
+.header-top {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+}
+
+.theme-btn {
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    font-size: 0.85rem;
+}
+
+.theme-btn:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.name-input-container {
+    margin: 10px 0;
+}
+
+.name-input-container input {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: white;
+    text-align: center;
+    padding: 6px 12px;
+    border-radius: 20px;
+    outline: none;
+}
+
+.name-input-container input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+#clock {
+    font-size: 2.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+#date {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+/* Main Cards */
+.main-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+}
+
+body.dark-mode .card {
+    background: #2b2b3d;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+    font-size: 1.25rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #f1f2f6;
+    padding-bottom: 8px;
+}
+
+body.dark-mode .card h2 {
+    border-bottom-color: #3b3b4f;
+}
+
+/* Timer */
+.timer-display {
+    font-size: 3.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.timer-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    background-color: #6c5ce7;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#stop-btn { background-color: #d63031; }
+#reset-btn { background-color: #b2bec3; }
+
+/* Inputs & To-Do List */
+.todo-input-group, .link-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+input[type="text"], input[type="url"] {
+    padding: 10px 12px;
+    border: 1px solid #dfe6e9;
+    border-radius: 8px;
+    outline: none;
+}
+
+body.dark-mode input[type="text"], body.dark-mode input[type="url"] {
+    background-color: #1e1e2e;
+    border-color: #444;
+    color: #fff;
+}
+
+.error-msg {
+    color: #d63031;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+.todo-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f8f9fa;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border-left: 4px solid #6c5ce7;
+}
+
+body.dark-mode .todo-item {
+    background: #1e1e2e;
+}
+
+.todo-item.completed span {
+    text-decoration: line-through;
+    color: #b2bec3;
+}
+
+/* Quick Links */
+.quick-links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.quick-link-btn {
+    display: inline-block;
+    text-align: center;
+    background-color: #f1f2f6;
+    color: #2d3436;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+body.dark-mode .quick-link-btn {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
